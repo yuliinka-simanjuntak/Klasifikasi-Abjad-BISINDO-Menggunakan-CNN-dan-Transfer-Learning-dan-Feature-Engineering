@@ -1,0 +1,1 @@
+# Klasifikasi-Abjad-BISINDO-Menggunakan-CNN-dan-Transfer-Learning-dan-Feature-Engineering
